@@ -65,3 +65,4 @@ CodeAlpha_EcommerceStore/
 - Swap SQLite for Postgres in `settings.py` for production.
 - Consider adding a payment gateway integration (Stripe/Razorpay) before treating this as production-ready — current checkout just records the order.
 - For the CodeAlpha submission: push this repo as `CodeAlpha_EcommerceStore` on GitHub, record a short walkthrough video, and post it on LinkedIn tagging @CodeAlpha.
+Author: Niraj Kedare
